@@ -31,7 +31,7 @@ and continuous systems.
 - GSAP (animations)
 - Tailwind CSS v4
 - Rough.js
-- MUI (select components)
+- MUI (sliders)
 
 ---
 
