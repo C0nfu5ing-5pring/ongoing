@@ -1,0 +1,37 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: vanilla;
+  src: url(./fonts/VanillaCreamOx-Regular.otf);
+}
+
+@font-face {
+  font-family: scribeedoo;
+  src: url(./fonts/Scribeedoo.ttf);
+}
+
+@font-face {
+  font-family: inlines;
+  src: url(./fonts/inlines.rough.ttf);
+}
+
+@font-face {
+  font-family: wahroonga;
+  src: url(./fonts/Wahroonga.ttf);
+}
+
+.vanilla {
+  font-family: vanilla, serif;
+}
+
+.inlines {
+  font-family: inlines, serif;
+}
+
+.wahroonga {
+  font-family: wahroonga, serif;
+}
+
+.scribeedoo {
+  font-family: scribeedoo, serif;
+}
